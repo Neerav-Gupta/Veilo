@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-electron/
+electron/**/*.js
+electron/**/*.js.map
+!electron/**/*.ts
+
+# Generated icons (regenerate with corepack/Pillow script, or keep if you want it tracked)
+# build/icon.png
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Env
+.env
+.env.local
+
+# electron-builder
+*.dmg
+*.blockmap
