@@ -98,7 +98,7 @@ It started as an independent research project and proof-of-concept around modern
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/veilo.git
+git clone https://github.com/Neerav-Gupta/veilo.git
 cd veilo
 npm install
 npm run dev
